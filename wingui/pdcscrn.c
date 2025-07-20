@@ -1512,6 +1512,8 @@ static HMENU set_menu( void)
 #else
     AppendMenu( hMenu, MF_STRING, WM_CHOOSE_FONT, "Font");
 #endif
+    AppendMenu( hMenu, MF_STRING, WM_ENLARGE_FONT, _T( "Enlarge Font"));
+    AppendMenu( hMenu, MF_STRING, WM_SHRINK_FONT, _T( "Shrink Font"));
     return( hMenu);
 }
 
